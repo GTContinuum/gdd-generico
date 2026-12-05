@@ -8,6 +8,11 @@
 
 # GDD genérico
 
+> [!IMPORTANT]
+> Este repositorio está archivado. La versión actual de las plantillas (1.0, en Markdown y Word) y los nuevos recursos de GTC viven en **[GTC-edu/recursos-abiertos](https://github.com/GTC-edu/recursos-abiertos)**, donde también puedes contribuir.
+>
+> El contenido de este repositorio se publica bajo [CC0 1.0 Universal](LICENSE) (dominio público).
+
 Una estructura modular para documentar el diseño, la producción y el lanzamiento de un videojuego. Está pensada para estudiantes, equipos independientes y estudios nuevos que necesitan convertir una idea en decisiones claras y comprobables.
 
 No es necesario completar todas las fichas. Elige únicamente los documentos que ayuden a resolver una pregunta o comunicar una decisión de tu proyecto.
